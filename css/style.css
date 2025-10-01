@@ -1,0 +1,78 @@
+body {
+    background:lightblue;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.cabecalho {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px 0;
+    color: #005f7f;
+    background-color: whitesmoke;
+    width: 95%;
+    margin: 20px auto;
+    border-radius: 12px;
+    border: solid #005f7f;
+    
+}
+
+.produto {
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: #ffffffcc;
+    border: solid #005f7f;
+}
+
+.rodape {
+    background-color: #111;
+    font-size: 14px;
+    color: #eee;
+    padding: 20px;
+    text-align: center;
+    border-top: 3px solid #005f7f;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    border: solid #005f7f;
+}
+
+.contato {
+    width: 90%;
+    margin: 24px auto;
+    padding: 16px;
+    background: #e3f6fd;
+    border-radius: 8px;
+    border: 1px solid #005f7f;
+}
+
+.contato label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.contato input,
+.contato textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #b3e0f7;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.contato button {
+    background: #005f7f;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
